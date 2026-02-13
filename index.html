@@ -1,0 +1,41 @@
+﻿<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <style>
+        body {
+            background-image: url('images/background-image.jpg');
+            background-repeat: no-repeat;
+            background-size: cover;
+            background-attachment: fixed;
+            background-position: center;
+        }
+        a {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            color: darkred;
+       
+            font-size: 30px;
+        }
+        body.changed {
+            background-image: url('images/morda.jpg')
+        }
+        body.changed a {
+            color: black !important
+        }
+    </style>
+</head>
+<body>
+    <a href="https://t.me/+9cr8S1oZN8VhMjAy">https://t.me/+9cr8S1oZN8VhMjAy</a>
+    <script>
+        setTimeout(function() {
+            document.body.classList.add('changed');
+            setTimeout(function() {
+                document.body.classList.remove('changed')
+            }, 180)
+        }, 5000)
+    </script>
+</body>
+</html>
